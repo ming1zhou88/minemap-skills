@@ -39,11 +39,11 @@ map.removeSceneComponent("s3m-cbd");
 
 当前运行路径是：
 
-- `Map#addSceneComponent(...)`
-- `Style#addSceneComponent(...)`
-- `Style#addS3M(...)`
-- `S3MTilesLayer`
-- `S3MCollection`
+-   `Map#addSceneComponent(...)`
+-   `Style#addSceneComponent(...)`
+-   `Style#addS3M(...)`
+-   `S3MTilesLayer`
+-   `S3MCollection`
 
 `S3MCollection` 在渲染管线里和 `modelCollection`、`tilesetCollection`、`primitiveCollection`、`sceneObjectCollection` 同级更新，因此 S3M 更接近三维场景组件，不是普通 style layer。
 
@@ -51,8 +51,8 @@ map.removeSceneComponent("s3m-cbd");
 
 S3M 主要接受两类配置：
 
-- S3MB JSON 配置，常见为 `.scp` 文件或 SuperMap `.../config` 服务地址。
-- 旧版 XML SCP，其中 OSG 文件入口会从 `.osgb` 归一到 `.s3m`。
+-   S3MB JSON 配置，常见为 `.scp` 文件或 SuperMap `.../config` 服务地址。
+-   旧版 XML SCP，其中 OSG 文件入口会从 `.osgb` 归一到 `.s3m`。
 
 加载器会用资源地址推导基础路径，再按相对路径解析瓦片和附属文件。SuperMap realspace 服务会把内部瓦片路径改写到 `/rest/realspace/.../data/path/...` 这一类地址下。
 
@@ -100,18 +100,18 @@ map.addSceneComponent({
 
 `map.addSceneComponent({ type: "s3m" })` 返回的是 `S3MTilesLayer`。当前确认有用的控制包括：
 
-- `ready` 与 `readyPromise`
-- `show` / `visible`
-- `rectangle`
-- `totalMemoryUsageInBytes`
-- `maximumMemoryUsage`
-- `lodRangeScale` 或 `setLodRangeScale(value)`
-- `selectedColor`
-- `selectEnabled`
-- `setSelection(ids)`
-- `releaseSelection()`
-- `setVisibleInViewport(index, visible)`
-- `getVisibleInViewport(index)`
+-   `ready` 与 `readyPromise`
+-   `show` / `visible`
+-   `rectangle`
+-   `totalMemoryUsageInBytes`
+-   `maximumMemoryUsage`
+-   `lodRangeScale` 或 `setLodRangeScale(value)`
+-   `selectedColor`
+-   `selectEnabled`
+-   `setSelection(ids)`
+-   `releaseSelection()`
+-   `setVisibleInViewport(index, visible)`
+-   `getVisibleInViewport(index)`
 
 `_rootTiles`、`_requestTiles`、`_style3D`、`_objsOperationList` 这类下划线字段只当内部实现细节，不写进业务方案。
 
@@ -120,7 +120,7 @@ map.addSceneComponent({
 S3M 已包含 CRN 纹理解码路径。相关 demo 会设置：
 
 ```javascript
-window.minemapCDN = "http://192.168.152.123/minemap-engine/minemap-CDN";
+window.minemapCDN = "https://minedata.cn/minemapapi/minemap-CDN";
 ```
 
 部署环境需要提供等价 CDN 路径，确保 CRN/WASM 依赖可被请求到。若几何已出现但纹理缺失、图层长时间不显示，先查 `window.minemapCDN`、CRN/WASM 网络请求和 CORS。
@@ -135,32 +135,32 @@ S3M 更新受 `CRNTranscoder.wasmReady` 控制。首帧里 `S3MTilesLayer.update
 
 ## 常见错误
 
-- 在业务代码里直接 `new S3MTilesLayer(...)`。
-- S3M 数据含 CRN 纹理时忘记配置 `window.minemapCDN`。
-- 把 `readyPromise` 理解成所有子瓦片都已驻留；它更偏根配置/根瓦片就绪。
-- 多个 S3M 数据复用同一个 `id`。
-- 用 `queryRenderedFeatures` 做 S3M 拾取；S3M 走三维场景组件路径，交互要按场景拾取模式处理。
+-   在业务代码里直接 `new S3MTilesLayer(...)`。
+-   S3M 数据含 CRN 纹理时忘记配置 `window.minemapCDN`。
+-   把 `readyPromise` 理解成所有子瓦片都已驻留；它更偏根配置/根瓦片就绪。
+-   多个 S3M 数据复用同一个 `id`。
+-   用 `queryRenderedFeatures` 做 S3M 拾取；S3M 走三维场景组件路径，交互要按场景拾取模式处理。
 
 ## 源码依据
 
-- `source/style/style.js`
-- `source/style/S3MCollection.js`
-- `source/renderer/RenderGroup.js`
-- `source/third-party/s3m/S3MTiles/S3MTilesLayer.js`
-- `source/third-party/s3m/S3MTiles/Core/CRNTranscoder.js`
-- `source/third-party/s3m/S3MParser/S3ModelParser.js`
+-   `source/style/style.js`
+-   `source/style/S3MCollection.js`
+-   `source/renderer/RenderGroup.js`
+-   `source/third-party/s3m/S3MTiles/S3MTilesLayer.js`
+-   `source/third-party/s3m/S3MTiles/Core/CRNTranscoder.js`
+-   `source/third-party/s3m/S3MParser/S3ModelParser.js`
 
 ## Demo 依据
 
-- `demo/html/S3M.html`
-- `demo/html/S3M_Pipeline.html`
-- `demo/html/S3M_JinJiang.html`
+-   `demo/html/S3M.html`
+-   `demo/html/S3M_Pipeline.html`
+-   `demo/html/S3M_JinJiang.html`
 
 `S3M.html` 的数据服务依赖当前 checkout 未提供的外部资源，不要把它当作可离线运行的测试夹具。
 
 ## 相关技能
 
-- `minemap-scene-components`
-- `minemap-3d-tiles-runtime-control`
-- `minemap-model-runtime-debug`
-- `minemap-compressed-texture-runtime`
+-   `minemap-scene-components`
+-   `minemap-3d-tiles-runtime-control`
+-   `minemap-model-runtime-debug`
+-   `minemap-compressed-texture-runtime`

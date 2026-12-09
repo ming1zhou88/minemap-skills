@@ -2,7 +2,7 @@
 name: minemap-pmrem-and-environment
 description: MineMap environment 环境贴图、HDR/cubemap 输入与内部 PMREM 边界。用于全局 PBR 环境配置和资源管理，不推荐内部 PMREM 构造器。
 metadata:
-  minemap-version: 4.28.2
+    minemap-version: 4.28.3
 ---
 
 # MineMap PMREM and Environment
@@ -78,7 +78,7 @@ map.environment = null; // 清除（回退到自动抓帧）
 
 ## 内部 PMREM 边界
 
-PMREMGenerator 位于 source/third-party/threejs/pmrem/PMREMGenerator.js，未公开导出；不能构造 minemap.PMREMGenerator，也不能依赖 painter._pmremGenerator。设置 map.environment 后，引擎内部调用 PMREM，业务无需手动 fromScene/fromCubemap 或 dispose 引擎实例。PMREM 是卷积预过滤辐射环境贴图，不是“切比雪夫近似”。自行创建的输入纹理在确认无人引用后释放；引擎内部帧缓冲由引擎管理。
+PMREMGenerator 位于 source/third-party/threejs/pmrem/PMREMGenerator.js，未公开导出；不能构造 minemap.PMREMGenerator，也不能依赖 painter.\_pmremGenerator。设置 map.environment 后，引擎内部调用 PMREM，业务无需手动 fromScene/fromCubemap 或 dispose 引擎实例。PMREM 是卷积预过滤辐射环境贴图，不是“切比雪夫近似”。自行创建的输入纹理在确认无人引用后释放；引擎内部帧缓冲由引擎管理。
 
 ## Architecture Positioning
 
@@ -152,8 +152,8 @@ map.environment = null;
 
 ```javascript
 const hdrTextureOptions = {
-  pixelDatatype: minemap.WebGLConstants.HALF_FLOAT,
-  resourceFormat: "HDR"
+	pixelDatatype: minemap.WebGLConstants.HALF_FLOAT,
+	resourceFormat: "HDR"
 };
 ```
 

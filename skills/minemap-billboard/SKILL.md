@@ -2,7 +2,7 @@
 name: minemap-billboard
 description: MineMap 3D 公告板（Billboard）专题。覆盖 BillboardMaterial / BillboardGeometry / BillboardInstance 动画、拾取高亮、动态纹理更新与轨迹对象联动；不与 DOM 覆盖物 Marker 混淆。
 metadata:
-  minemap-version: 4.28.2
+    minemap-version: 4.28.3
 ---
 
 # MineMap Billboard（3D 公告板）
@@ -55,19 +55,20 @@ BillboardInstance 是动画内部类型，未从 source/index.js 导出，不存
 
 ## `BillboardMaterial` 公开参数
 
-| 参数       | 说明                                     |
-| ---------- | ---------------------------------------- |
-| `position` | 经纬度+高度 `[lng, lat, alt]`            |
-| `scale`    | `[X, Y, Z]`，X / Y 是世界米，Z 是缩放    |
-| `center`   | `Vector2`，锚点 [0..1, 0..1]             |
-| `rotation` | 弧度                                     |
-| `image`    | `HTMLCanvasElement` / `HTMLImageElement` |
-| `imageUrl` | 与 `image` 二选一；URL 形式              |
-| `flipY`    | 翻转纹理 Y（参考 WebGL 纹理属性）        |
-| `color`    | `Vector4` (r, g, b, a) 颜色板            |
+| 参数              | 说明                                                                             |
+| ----------------- | -------------------------------------------------------------------------------- |
+| `position`        | 经纬度+高度 `[lng, lat, alt]`                                                    |
+| `scale`           | `[X, Y, Z]`，X / Y 是世界米，Z 是缩放                                            |
+| `center`          | `Vector2`，锚点 [0..1, 0..1]                                                     |
+| `rotation`        | 弧度                                                                             |
+| `image`           | `HTMLCanvasElement` / `HTMLImageElement`                                         |
+| `imageUrl`        | 与 `image` 二选一；URL 形式                                                      |
+| `flipY`           | 翻转纹理 Y（参考 WebGL 纹理属性）                                                |
+| `color`           | `Vector4` (r, g, b, a) 颜色板                                                    |
 | `pixelResolution` | `[width, height]` 固定屏幕像素尺寸；设置后优先于 `scale` / `center` / `rotation` |
 
 > `image` 是元素，`imageUrl` 是路径。`material.image = newCanvas` 可以热替换纹理。
+
 ### 固定像素尺寸与轨迹公告板
 
 需要让车牌、设备编号等公告板不随地图缩放改变视觉尺寸时，给 `BillboardMaterial` 设置 `pixelResolution`：

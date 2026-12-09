@@ -2,7 +2,7 @@
 name: minemap-layer-system
 description: MineMap 图层系统规范。用于图层类型选型、各类 layer 参数展开、增删改移、过滤、缩放范围与渲染顺序控制。
 metadata:
-  minemap-version: 4.28.2
+    minemap-version: 4.28.3
 ---
 
 # MineMap Layer System

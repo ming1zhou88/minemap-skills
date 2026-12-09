@@ -2,20 +2,22 @@
 name: minemap-official-resources-and-onboarding
 description: MineMap 官网、帮助中心、账号开通、文档查找、示例查找与版本核对规范。用于新项目接入前的资料定位和官方入口导航。
 metadata:
-  minemap-version: 4.28.2
+    minemap-version: 4.28.3
 ---
 
 # MineMap Official Resources And Onboarding
 
 ## Quick Start
 
+用户要快速上手或可运行源码时，使用 [minemap-quick-start](../minemap-quick-start/SKILL.md)，直接提供完整源码；本技能负责官方资料与开通导航。
+
 先记住 5 个公开入口：
 
 -   官网首页：`https://minedata.cn/`
 -   MineMap 公开平台 / 登录入口：`https://map.minedata.cn/`
--   3D Ultra 开发指南：`https://minedata.cn/nce-support/guide-3D-Ultra`
--   3D Ultra API 参考：`https://minedata.cn/nce-support/api-3D-Ultra`
--   3D Ultra 示例中心：`https://minedata.cn/nce-support/demoCenter-3D-Ultra`
+-   3D Ultra 开发指南：`https://minedata.cn/mine-support/web/v4/guide`
+-   3D Ultra API 参考：`https://minedata.cn/mine-support/web/v4/documentation`
+-   3D Ultra 示例中心：`https://minedata.cn/mine-support/web/v4/demo`
 
 推荐顺序：
 
@@ -163,11 +165,11 @@ MineData 官网和支持中心不是一类入口，要分开理解：
 
 支持站点当前公开暴露的 MineMap 3D Ultra 入口包括：
 
--   开发指南：`https://minedata.cn/nce-support/guide-3D-Ultra`
--   API 参考：`https://minedata.cn/nce-support/api-3D-Ultra`
--   示例中心：`https://minedata.cn/nce-support/demoCenter-3D-Ultra`
--   更新日志：`https://minedata.cn/nce-support/changelog-3D-Ultra`
--   常见问题：`https://minedata.cn/nce-support/faq-3D-Ultra`
+-   开发指南：`https://minedata.cn/mine-support/web/v4/guide`
+-   API 参考：`https://minedata.cn/mine-support/web/v4/documentation`
+-   示例中心：`https://minedata.cn/mine-support/web/v4/demo`
+-   更新日志：`https://minedata.cn/mine-support/web/v4/change-log`
+-   常见问题：`https://minedata.cn/mine-support/web/v4/questions`
 
 其中最有价值的不是单个页面，而是这个顺序：
 
@@ -283,12 +285,12 @@ API 参考页当前可确认：
 
 -   存在独立的 3D Ultra API 参考入口
 -   页面带版本概念
--   你给出的旧版 API 参考链接是 `v4.21.0`
+-   应从 4.0 参考文档入口选择当前公开版本，避免沿用固定旧版深链接
 
 这对本仓库的实际意义是：
 
 -   API 参考可以作为公开命名与注释的辅助来源
--   但本仓库当前引擎基线是 `4.27.1`
+-   但本仓库当前引擎基线是 `4.28.3`
 -   如果 API 参考页版本落后于源码版本，**以源码为准**
 
 因此正确顺序是：
@@ -339,13 +341,13 @@ API 参考页当前可确认：
 
 ### 1) 不要把官网任意页面版本当成仓库版本
 
-你给出的 API 参考链接是：
+4.0 API 参考统一从以下入口选择站点提供的版本：
 
--   `https://minedata.cn/mine-support/web/v4/documentation/api-reference/v4.21.0/index`
+-   `https://minedata.cn/mine-support/web/v4/documentation`
 
 而本仓库当前整理基线是：
 
--   `minemap-3d-engine@4.27.1`
+-   `minemap-3d-engine@4.28.3`
 
 这意味着：
 
@@ -380,7 +382,7 @@ API 参考页当前可确认：
 ## Strict Constraints
 
 -   不要把官网产品介绍当成技术行为定义
--   不要把 API 参考页旧版本内容直接当成 `4.27.1` 的精确行为
+-   不要把 API 参考页旧版本内容直接当成 `4.28.3` 的精确行为
 -   不要写“官网可自助注册”这类未确认事实
 -   不要只看 guide 就下结论，MineMap 很多关键细节必须回 `source/`
 -   不要只依赖官网示例中心，当前仓库 `demo/` 同样是重要证据源

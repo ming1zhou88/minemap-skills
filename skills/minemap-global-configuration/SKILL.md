@@ -2,10 +2,20 @@
 name: minemap-global-configuration
 description: MineMap 全局配置、key/solution、域名地址、sprite/fonts、minemapCDN 与启动前配置顺序。用于指导用户正确完成地图初始化前的配置，不再把 accessToken 作为主推荐路径。
 metadata:
-  minemap-version: 4.28.2
+    minemap-version: 4.28.3
 ---
 
 # MineMap Global Configuration
+
+## 4.0 资源入口
+
+SDK 使用 `https://minedata.cn/minemapapi/v4/latest/minemap.js` 与同目录 `minemap.css`。在线 latest 不保证固定为本仓库 4.28.3；项目交付时使用已确认的 SDK 版本。下面的雪碧图使用 4.0 资源地址。
+
+官方 4.0 示例的 `@minemapCDN` 仍映射到共享目录 `https://minedata.cn/minemapapi/minemap-CDN`，该目录用于 WASM、解码器等辅助资源；不要自行拼接不存在的版本子目录。服务 API 地址由部署环境决定，不能机械添加 `/v4`。
+
+[直接提供 4.0 快速上手源码](../minemap-quick-start/SKILL.md)。
+
+试用 key、额度限制、401 与申请方式见 [minemap-key-and-service-access](../minemap-key-and-service-access/SKILL.md)。生成新手示例时同步提供这些说明。
 
 ## Quick Start
 
@@ -14,7 +24,7 @@ metadata:
 minemap.domainUrl = "https://minedata.cn";
 minemap.dataDomainUrl = "https://minedata.cn";
 minemap.serverDomainUrl = "https://minedata.cn";
-minemap.spriteUrl = "https://minedata.cn/minemapapi/sprite/latest/sprite";
+minemap.spriteUrl = "https://minemap.minedata.cn/minemapapi/v4.0.0/sprite/sprite";
 minemap.serviceUrl = "https://minedata.cn/service/";
 
 minemap.key = "<替换成你的 key>";
@@ -181,7 +191,7 @@ MineMap 把一批启动配置直接挂在 `minemap` 顶层对象上。
 minemap.domainUrl = "https://minedata.cn";
 minemap.dataDomainUrl = "https://minedata.cn";
 minemap.serverDomainUrl = "https://minedata.cn";
-minemap.spriteUrl = "https://minedata.cn/minemapapi/sprite/latest/sprite";
+minemap.spriteUrl = "https://minemap.minedata.cn/minemapapi/v4.0.0/sprite/sprite";
 minemap.serviceUrl = "https://minedata.cn/service/";
 minemap.key = "...";
 minemap.solution = 11001;
@@ -349,7 +359,7 @@ MineMap 的资源 URL 和样式资源解析很多都是启动早期就发生的�
 minemap.domainUrl = "https://minedata.cn";
 minemap.dataDomainUrl = "https://minedata.cn";
 minemap.serverDomainUrl = "https://minedata.cn";
-minemap.spriteUrl = "https://minedata.cn/minemapapi/sprite/latest/sprite";
+minemap.spriteUrl = "https://minemap.minedata.cn/minemapapi/v4.0.0/sprite/sprite";
 minemap.serviceUrl = "https://minedata.cn/service/";
 minemap.key = "<你的 key>";
 minemap.solution = 11001;

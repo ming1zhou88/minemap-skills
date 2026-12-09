@@ -2,7 +2,7 @@
 name: minemap-release-skill-maintenance
 description: 从 MineMap master 发布源码审计并更新技能库。用于生成新版本 skills、版本同步、覆盖和误用审查；不用于普通业务地图开发。
 metadata:
-  minemap-version: 4.28.2
+    minemap-version: 4.28.3
 ---
 
 # MineMap Release Skill Maintenance
@@ -29,11 +29,11 @@ git diff --check
 
 ## 校验边界
 
-- metadata.minemap-version 是当前适用版本，历史“某版本新增”描述应保留；不全局替换旧版本叙述。
-- sync 生成版本元数据、列表和 manifest，不自动生成正确 API 内容。源码修改后必须完成实际审查再运行。
-- validate 验证结构、链接、JavaScript 语法和索引；inspect 的未匹配名称/未提及导出是人工复核线索，否定示例和内部类可能误报。
-- 有源码无 demo 的公开能力可记录，注明未联调；不能因缺 demo 漏掉真实入口。
-- 静态检查不等于浏览器运行通过。有真实资源才联调，区分语法、源码核对和行为验证。
-- 脚本用仓库现有 Node 依赖 js-yaml/@babel/parser。纯文档更新不执行上传/发布命令。
-- 最后核对分支/diff 并汇报结果，提交、推送或安装到个人目录按用户任务范围处理，不由脚本隐式执行。
-- [脚本](../../scripts/)、[README](../../README.md)、[生成教程](../../SKILL-AUTHORING-TUTORIAL.md)。
+-   metadata.minemap-version 是当前适用版本，历史“某版本新增”描述应保留；不全局替换旧版本叙述。
+-   sync 生成版本元数据、列表和 manifest，不自动生成正确 API 内容。源码修改后必须完成实际审查再运行。
+-   validate 验证结构、链接、JavaScript 语法和索引；inspect 的未匹配名称/未提及导出是人工复核线索，否定示例和内部类可能误报。
+-   有源码无 demo 的公开能力可记录，注明未联调；不能因缺 demo 漏掉真实入口。
+-   静态检查不等于浏览器运行通过。有真实资源才联调，区分语法、源码核对和行为验证。
+-   脚本用仓库现有 Node 依赖 js-yaml/@babel/parser。纯文档更新不执行上传/发布命令。
+-   最后核对分支/diff 并汇报结果，提交、推送或安装到个人目录按用户任务范围处理，不由脚本隐式执行。
+-   [脚本](../../scripts/)、[README](../../README.md)、[生成教程](../../SKILL-AUTHORING-TUTORIAL.md)。

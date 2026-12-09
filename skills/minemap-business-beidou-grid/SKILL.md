@@ -2,7 +2,7 @@
 name: minemap-business-beidou-grid
 description: MineMap 北斗网格码业务规范。用于网格编码可视化、动态调度、网格高亮与空间索引表达。
 metadata:
-  minemap-version: 4.28.2
+    minemap-version: 4.28.3
 ---
 
 # MineMap Business: BeiDou Grid
@@ -59,10 +59,10 @@ const grids3d = map.queryBeiDouGridsInFrustum({ level: 5, maxDistance: 10000 });
 const grids2d = map.queryBeiDouGrids2DInFrustum({ level: 5, maxDistance: 10000, bufferDistance: 100 });
 ```
 
-- `queryBeiDouGridsInFrustum()` 返回 3D 视锥内与指定级别网格相交的 `id` / `level` 列表。
-- `queryBeiDouGrids2DInFrustum()` 根据屏幕地面可见多边形查询二维网格，可用 `bufferDistance` 外扩视野边缘。
-- 两个方法都返回 `{ grids, count, elapsed }`，`level` 必须在 1–10 范围内；默认最远距离为 10 km。
-- 视野查询适合临时筛选服务端或显示结果，不会自动创建、绘制或高亮 `BeiDouGrid` 对象。
+-   `queryBeiDouGridsInFrustum()` 返回 3D 视锥内与指定级别网格相交的 `id` / `level` 列表。
+-   `queryBeiDouGrids2DInFrustum()` 根据屏幕地面可见多边形查询二维网格，可用 `bufferDistance` 外扩视野边缘。
+-   两个方法都返回 `{ grids, count, elapsed }`，`level` 必须在 1–10 范围内；默认最远距离为 10 km。
+-   视野查询适合临时筛选服务端或显示结果，不会自动创建、绘制或高亮 `BeiDouGrid` 对象。
 
 在高俯仰角或大范围查询时，先收紧 `maxDistance`、控制 `level`，再消费返回数组；不要直接把高层级全国网格全部实例化。
 

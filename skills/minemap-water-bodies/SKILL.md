@@ -2,7 +2,7 @@
 name: minemap-water-bodies
 description: MineMap 水体类选型与使用规范。覆盖 DynamicWater、Ocean、WaterPro、RiverFlowRenderer、FluidRenderer、FloodRenderer 与 ThreeLayer GPGPU 水文分析；按场景选择合适方案并正确接入、调参。当用户需要渲染水面、海面、河流、洪水或做水文分析时调用。
 metadata:
-  minemap-version: 4.28.2
+    minemap-version: 4.28.3
 ---
 
 # MineMap Water Bodies
@@ -88,16 +88,25 @@ Tessendorf FFT 频谱 + Gerstner 涌浪 + GGX 着色 + 程序化泡沫。依赖 
 
 ```javascript
 const ocean = new minemap.Ocean({
-  positions: waterOuterRing,      // 业务经纬度外环，不支持孔洞/MultiPolygon
-  ocean: { spectrum: 'JONSWAP', windSpeed: 9, windDirection: 43, fetch: 150000,
-           fftSize: 128, meshResolution: 256, patchSize: 1200 },
-  water: { roughness: 0.09, specular: 0.8, ior: 1.333 },
-  foam: { threshold: 0.62 },
-  lighting: { month: 6, day: 6, hours: 10 }
+	positions: waterOuterRing, // 业务经纬度外环，不支持孔洞/MultiPolygon
+	ocean: {
+		spectrum: "JONSWAP",
+		windSpeed: 9,
+		windDirection: 43,
+		fetch: 150000,
+		fftSize: 128,
+		meshResolution: 256,
+		patchSize: 1200
+	},
+	water: { roughness: 0.09, specular: 0.8, ior: 1.333 },
+	foam: { threshold: 0.62 },
+	lighting: { month: 6, day: 6, hours: 10 }
 });
 map.addSceneComponent(ocean);
 ocean.updateOptions({ ocean: { windSpeed: 12 } });
-ocean.pause(); ocean.resume(); ocean.setSunLightTime({ hours: 14 });
+ocean.pause();
+ocean.resume();
+ocean.setSunLightTime({ hours: 14 });
 ```
 
 约束：`positions` / `fftSize` / `meshResolution` 变化会重建资源，不要在高频回调里连续调用；单外环，无孔洞。
@@ -108,11 +117,12 @@ Gerstner 波叠加 + 程序化泡沫（白帽/岸线/接触/尾迹）+ 程序化
 
 ```javascript
 const waterPro = new minemap.WaterPro({
-  positions: waterOuterRing, excludePositions: excludedRings, // 业务提供外环及排除区
-  waves: { windDirection: 28.8, amplitude: 0.72 },
-  foam: { coverage: 0.9, shoreWidth: 3.4 },
-  underwater: { fogStrength: 1, causticStrength: 1 },
-  post: { exposure: 1.05, bloom: 0.5 }
+	positions: waterOuterRing,
+	excludePositions: excludedRings, // 业务提供外环及排除区
+	waves: { windDirection: 28.8, amplitude: 0.72 },
+	foam: { coverage: 0.9, shoreWidth: 3.4 },
+	underwater: { fogStrength: 1, causticStrength: 1 },
+	post: { exposure: 1.05, bloom: 0.5 }
 });
 map.addSceneComponent(waterPro);
 const surface = waterPro.sampleSurface(boatPosition, boatHeading); // 返回 height/pitch/roll
@@ -152,13 +162,19 @@ river.restart();
 
 ```javascript
 const fluid = new minemap.FluidRenderer(map, {
-  lonLat: [118.5718, 29.8221],
-  width: 1024, height: 1024,
-  dimensions: new minemap.Math.Vector3(10000, 10000, 1000),
-  sourceUv: new minemap.Math.Vector2(0.5, 0.5),
-  flowInertia: 0.995, flowForce: 0.25, timeStep: 0.3
+	lonLat: [118.5718, 29.8221],
+	width: 1024,
+	height: 1024,
+	dimensions: new minemap.Math.Vector3(10000, 10000, 1000),
+	sourceUv: new minemap.Math.Vector2(0.5, 0.5),
+	flowInertia: 0.995,
+	flowForce: 0.25,
+	timeStep: 0.3
 });
-fluid.pause(); fluid.resume(); fluid.reset(); fluid.destroy();
+fluid.pause();
+fluid.resume();
+fluid.reset();
+fluid.destroy();
 ```
 
 约束：参数较敏感，尽量初始化时调好；视觉偏仿真示意；重建有成本。

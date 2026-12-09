@@ -2,7 +2,7 @@
 name: minemap-widget-and-controls
 description: MineMap 控件与 widget 体系。涵盖 IControl 协议、map.addControl/removeControl/hasControl、自定义控件，以及 Navigation/Scale/Fullscreen/Geolocate/Attribution、Thumbnail、FPSControl、ModelTransformationControl、BatchAddInstanceControl 的使用边界。
 metadata:
-  minemap-version: 4.28.2
+    minemap-version: 4.28.3
 ---
 
 # MineMap Widget And Controls
@@ -228,9 +228,9 @@ if (!map.hasControl(scale)) {
 控件相关资料，建议固定查这几个入口：
 
 -   官网首页：`https://minedata.cn/`
--   3D Ultra 开发指南：`https://minedata.cn/nce-support/guide-3D-Ultra`
--   3D Ultra API 参考：`https://minedata.cn/nce-support/api-3D-Ultra`
--   3D Ultra 示例中心：`https://minedata.cn/nce-support/demoCenter-3D-Ultra`
+-   3D Ultra 开发指南：`https://minedata.cn/mine-support/web/v4/guide`
+-   3D Ultra API 参考：`https://minedata.cn/mine-support/web/v4/documentation`
+-   3D Ultra 示例中心：`https://minedata.cn/mine-support/web/v4/demo`
 -   平台登录入口：`https://map.minedata.cn/main-user/login`
 
 当前公开页面能确认的是：

@@ -2,7 +2,7 @@
 name: minemap-marker-and-popup
 description: MineMap 的 Marker 与 Popup 规范。涵盖 DOM 覆盖物、三维高度、distanceDisplayCondition、拖拽、内容 API、地形场景与常见失败场景。
 metadata:
-  minemap-version: 4.28.2
+    minemap-version: 4.28.3
 ---
 
 # MineMap Marker And Popup
@@ -205,9 +205,9 @@ map.on("mousemove", "poi-layer", (e) => {
 `Marker` / `Popup` 相关公开资料建议一起查：
 
 -   官网首页：`https://minedata.cn/`
--   3D Ultra 开发指南：`https://minedata.cn/nce-support/guide-3D-Ultra`
--   3D Ultra API 参考：`https://minedata.cn/nce-support/api-3D-Ultra`
--   3D Ultra 示例中心：`https://minedata.cn/nce-support/demoCenter-3D-Ultra`
+-   3D Ultra 开发指南：`https://minedata.cn/mine-support/web/v4/guide`
+-   3D Ultra API 参考：`https://minedata.cn/mine-support/web/v4/documentation`
+-   3D Ultra 示例中心：`https://minedata.cn/mine-support/web/v4/demo`
 -   平台登录入口：`https://map.minedata.cn/main-user/login`
 
 当前公开页面能确认：

@@ -24,6 +24,7 @@ minemap-fundamentals :: MineMap 地图初始化、基础相机参数、生命周
 minemap-geojson-clustering-and-feature-state :: MineMap GeoJSON 聚合与 feature-state。用于大量点聚合、展开/分页查询、稳定要素 ID 和 hover 高亮，避免用 setData 重建数据表达选择状态。
 minemap-global-configuration :: MineMap 全局配置、key/solution、域名地址、sprite/fonts、minemapCDN 与启动前配置顺序。用于指导用户正确完成地图初始化前的配置，不再把 accessToken 作为主推荐路径。
 minemap-heatmap :: MineMap 热力图（heatmap）专题。用于二维 / 三维热力图、贴地热力、聚合权重、热力色阶与 3D 显示模式，重点说明 paint/layout 参数边界与典型失败场景。
+minemap-key-and-service-access :: MineMap 4.0 试用 key 配置、调用量限制、服务不可用和 HTTP 401 排查，以及正式 key 申请指引。首次接入、生成快速上手源码、用户询问 key 或遇到授权失败时使用。
 minemap-kml-source :: MineMap KML 数据源。用于加载 KML XML 文件或内容，解析 LineStyle / IconStyle / LabelStyle / PolyStyle 等样式继承，并把 KML 属性映射为 line / circle / fill / symbol 派生图层。
 minemap-layer-system :: MineMap 图层系统规范。用于图层类型选型、各类 layer 参数展开、增删改移、过滤、缩放范围与渲染顺序控制。
 minemap-lighting-and-shadows :: MineMap 光照与阴影规范。覆盖 `enableLight()`、`enableShadow()`、太阳时间、灯光对象、以及 `castShadow` / `receiveShadow` 的工程边界。
@@ -41,6 +42,7 @@ minemap-pmrem-and-environment :: MineMap environment 环境贴图、HDR/cubemap 
 minemap-post-process-and-render-pipeline :: MineMap 后处理阶段与渲染效果链规范。用于夜视、黑白、雨雪、雾效、描边、天际线等屏幕后处理。
 minemap-primitive-adapt-terrain :: MineMap Primitive 贴地规范。覆盖 `primitive.adaptTerrain`、几何前提、`classificationType` 联动、以及 raster `depth-test` 对贴地结果的影响。
 minemap-primitives-and-materials :: MineMap Primitive 体系、几何与材质组合、PointPrimitiveCollection 与渲染顺序控制。
+minemap-quick-start :: MineMap 4.0 新手快速上手与完整源码生成。用户第一次接入、快速起图、要可运行源码或最小示例，以及入门点标记、控件、相机飞行、栅格、聚合、3D Tiles、地形时使用；直接返回完整代码。
 minemap-release-skill-maintenance :: 从 MineMap master 发布源码审计并更新技能库。用于生成新版本 skills、版本同步、覆盖和误用审查；不用于普通业务地图开发。
 minemap-s3m :: MineMap S3M 倾斜摄影数据源。用于加载城市级三维模型（OSGB / S3M 切片 / 锦江示例）、S3M tileset 位置校正、太阳光联动与场景组件生命周期管理。
 minemap-scene-components :: MineMap 三维场景组件体系：SceneModel、SceneTileset、SceneObject（Earth/Skybox/AirLine 等），重点补全 glTF/glb 与 3D Tiles 参数边界。

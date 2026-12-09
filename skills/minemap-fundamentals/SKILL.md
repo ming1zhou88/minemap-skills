@@ -2,7 +2,7 @@
 name: minemap-fundamentals
 description: MineMap 地图初始化、基础相机参数、生命周期事件、控件添加与清理。用于新建地图、初始化交互、规范化启动流程。
 metadata:
-  minemap-version: 4.28.2
+    minemap-version: 4.28.3
 ---
 
 # MineMap Fundamentals
@@ -28,7 +28,7 @@ const map = new minemap.Map({
 	minZoom: 1,
 	maxZoom: 22,
 	projection: minemap.ProjectionType.MERCATOR,
-	renderBackend: "auto" // 4.28.2 实际使用 WebGL2 / WebGL1；WebGPU 当前为预留占位
+	renderBackend: "auto" // 4.28.3 实际使用 WebGL2 / WebGL1；WebGPU 当前为预留占位
 });
 
 map.on("load", () => {
@@ -391,7 +391,7 @@ new minemap.Popup({ closeOnMove: true }).setLngLat(e.lngLat).setHTML("<strong>pi
 
 ## See Also
 
-- [minemap-framework-lifecycle](../minemap-framework-lifecycle/SKILL.md)：框架挂载、异步与清理。
+-   [minemap-framework-lifecycle](../minemap-framework-lifecycle/SKILL.md)：框架挂载、异步与清理。
 
 -   `minemap-official-resources-and-onboarding`
 -   `minemap-global-configuration`

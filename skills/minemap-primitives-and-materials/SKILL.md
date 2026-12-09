@@ -2,7 +2,7 @@
 name: minemap-primitives-and-materials
 description: MineMap Primitive 体系、几何与材质组合、PointPrimitiveCollection 与渲染顺序控制。
 metadata:
-  minemap-version: 4.28.2
+    minemap-version: 4.28.3
 ---
 
 # MineMap Primitives and Materials

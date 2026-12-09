@@ -2,7 +2,7 @@
 name: minemap-s3m
 description: MineMap S3M 倾斜摄影数据源。用于加载城市级三维模型（OSGB / S3M 切片 / 锦江示例）、S3M tileset 位置校正、太阳光联动与场景组件生命周期管理。
 metadata:
-  minemap-version: 4.28.2
+    minemap-version: 4.28.3
 ---
 
 # MineMap S3M
@@ -137,7 +137,7 @@ const tileset = map.addSceneComponent({
 部分 S3M 数据使用 crn 压缩纹理，需要在页面里配置 `window.minemapCDN`，让引擎能够拉取 wasm 解码器。
 
 ```javascript
-window.minemapCDN = "https://your.cdn/minemap-CDN";
+window.minemapCDN = "https://minedata.cn/minemapapi/minemap-CDN";
 ```
 
 如果 CDN 没配，crn 纹理会失败并出现"紫黑方块"。

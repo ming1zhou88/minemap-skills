@@ -2,7 +2,7 @@
 name: minemap-business-roaming-and-tracking
 description: MineMap 轨迹动画、模型漫游、相机跟踪业务规范。用于巡检、车辆行驶、无人机路径回放、数字孪生漫游。
 metadata:
-  minemap-version: 4.28.2
+    minemap-version: 4.28.3
 ---
 
 # MineMap Business: Roaming and Tracking
@@ -104,17 +104,15 @@ const realtime = map.animationManager.addRealtime({
 	maxInstances: 500
 });
 
-realtime.update([
-	{ trackId: "car-01", position: [116.39, 39.90, 0], rotation: [90, 0, 90], timestamp: Date.now() }
-]);
+realtime.update([{ trackId: "car-01", position: [116.39, 39.9, 0], rotation: [90, 0, 90], timestamp: Date.now() }]);
 ```
 
-- `trackId` 是实例名；每次 `update()` 只传本轮变化的实例即可。
-- 默认把 `position` 当作 `[longitude, latitude, height]` 并转成笛卡尔坐标；`update(items, { cartesian: true })` 用于已是 Cartesian 的位置。
-- `duration` 使用毫秒，默认 1000；`easing` 可选 `linear`，其余取 `easeInOut`。
-- `timestamp` 不大于该轨迹已接收时间戳的更新会被忽略，适合过滤乱序数据。
-- 实例数最多 500；超出上限时更新会报错。需要退出时用 `map.animationManager.removeRealtime(id)`，它会销毁控制器并移除其管理的实例。
-- 若启用跟随，把 `animationTracking.name` 设为对应 `trackId`，并使用 `FOLLOW` 模式。
+-   `trackId` 是实例名；每次 `update()` 只传本轮变化的实例即可。
+-   默认把 `position` 当作 `[longitude, latitude, height]` 并转成笛卡尔坐标；`update(items, { cartesian: true })` 用于已是 Cartesian 的位置。
+-   `duration` 使用毫秒，默认 1000；`easing` 可选 `linear`，其余取 `easeInOut`。
+-   `timestamp` 不大于该轨迹已接收时间戳的更新会被忽略，适合过滤乱序数据。
+-   实例数最多 500；超出上限时更新会报错。需要退出时用 `map.animationManager.removeRealtime(id)`，它会销毁控制器并移除其管理的实例。
+-   若启用跟随，把 `animationTracking.name` 设为对应 `trackId`，并使用 `FOLLOW` 模式。
 
 不要对每条实时数据新建一个 JSON animation。也不要让同一 `trackId` 的实例同时由该控制器和业务代码独立销毁或复用；控制器移除轨迹时会从目标 collection 移除对应实例。
 

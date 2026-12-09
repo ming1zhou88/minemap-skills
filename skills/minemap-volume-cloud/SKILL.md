@@ -2,7 +2,7 @@
 name: minemap-volume-cloud
 description: MineMap 气象规则网格三维体渲染。适用于加载体数据 JSON 或内存网格、设置颜色映射和阈值、裁切或沿线剖切体数据。
 metadata:
-  minemap-version: 4.28.2
+    minemap-version: 4.28.3
 ---
 
 # MineMap VolumeCloud
@@ -39,9 +39,12 @@ const volume = map.addVolumeCloud({
 		cols,
 		heights,
 		values,
-		xmin, xmax,
-		ymin, ymax,
-		zmin, zmax
+		xmin,
+		xmax,
+		ymin,
+		ymax,
+		zmin,
+		zmax
 	},
 	threshold: 25,
 	steps: 500
@@ -62,7 +65,10 @@ const volume = map.addVolumeCloud({
 	url: "https://example.com/weather-grid.json",
 	clip: { z: [-0.3, 0.4] },
 	polylineSlice: {
-		positions: [[116.2, 39.7], [116.6, 40.0]],
+		positions: [
+			[116.2, 39.7],
+			[116.6, 40.0]
+		],
 		width: 500,
 		enabled: true,
 		showHelper: true
@@ -74,20 +80,20 @@ const volume = map.addVolumeCloud({
 
 ## 运行约束
 
-- `VolumeCloud` 要求 WebGL 2；WebGL 1 环境会失败，不存在自动降级到 WebGL 1 的渲染路径。
-- 三维纹理尺寸受设备 `MAX_3D_TEXTURE_SIZE` 限制。构造失败时先检查三轴尺寸和数据内存，再提高设备要求。
-- `readyPromise` 完成后再依赖加载结果；处理拒绝状态并显示可理解的错误。
-- 大体积数据优先在服务端裁剪、降采样或按需生成数据，避免把超大 `values` 数组直接送入浏览器。
-- 气象网格体渲染不要写成 `addSource({ type: "volume" })`；这是自定义 layer，不是 style source。
+-   `VolumeCloud` 要求 WebGL 2；WebGL 1 环境会失败，不存在自动降级到 WebGL 1 的渲染路径。
+-   三维纹理尺寸受设备 `MAX_3D_TEXTURE_SIZE` 限制。构造失败时先检查三轴尺寸和数据内存，再提高设备要求。
+-   `readyPromise` 完成后再依赖加载结果；处理拒绝状态并显示可理解的错误。
+-   大体积数据优先在服务端裁剪、降采样或按需生成数据，避免把超大 `values` 数组直接送入浏览器。
+-   气象网格体渲染不要写成 `addSource({ type: "volume" })`；这是自定义 layer，不是 style source。
 
 ## 依据
 
-- `source/api/map.js`（`addVolumeCloud`、`getVolumeCloud`、`removeVolumeCloud`）
-- `source/renderer/effects/volumeCloud/VolumeCloud.js`
-- `demo/html/VolumeCloud.html`
+-   `source/api/map.js`（`addVolumeCloud`、`getVolumeCloud`、`removeVolumeCloud`）
+-   `source/renderer/effects/volumeCloud/VolumeCloud.js`
+-   `demo/html/VolumeCloud.html`
 
 ## 相关技能
 
-- `minemap-volume-rendering`（图片切片堆叠的 VolumeShell）
-- `minemap-clouds-and-atmosphere`
-- `minemap-performance-and-backend`
+-   `minemap-volume-rendering`（图片切片堆叠的 VolumeShell）
+-   `minemap-clouds-and-atmosphere`
+-   `minemap-performance-and-backend`

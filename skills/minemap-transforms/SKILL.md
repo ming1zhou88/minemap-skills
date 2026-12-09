@@ -2,7 +2,7 @@
 name: minemap-transforms
 description: MineMap 坐标变换规范。覆盖 `cartographicToCartesian3()`、`cartographicToFixedFrame()`、`headingPitchRollToFixedFrame()`、`fixedFrameToHeadingPitchRoll()` 等高频变换入口。
 metadata:
-  minemap-version: 4.28.2
+    minemap-version: 4.28.3
 ---
 
 # MineMap Transforms

@@ -2,14 +2,14 @@
 name: minemap-business-gaussian-splatting
 description: MineMap Gaussian Splatting（3DGS）业务规范。适用于 .splat、PLY、SPZ 资产加载、定位、拾取和大场景选型；Spark 仅作为 demo 插件集成参考。
 metadata:
-  minemap-version: 4.28.2
+    minemap-version: 4.28.3
 ---
 
 # MineMap Business: Gaussian Splatting
 
 ## 对象与 Tileset 透明度
 
-4.28.2 的 GaussianSplatting 支持构造 opacity 和运行时 gs.opacity（0..1，构造与 shader 均钳制）；3DGS tiles 使用 tileset.opacity 与瓦片 opacity 的组合。不要仅修改网格材质假设能影响高斯着色，也不要把 opacity=0 当成释放内存。对应 demo：`demo/html/3DGaussianSplatting.html`、`demo/html/3DGS-3DTiles.html`。
+4.28.3 的 GaussianSplatting 支持构造 opacity 和运行时 gs.opacity（0..1，构造与 shader 均钳制）；3DGS tiles 使用 tileset.opacity 与瓦片 opacity 的组合。不要仅修改网格材质假设能影响高斯着色，也不要把 opacity=0 当成释放内存。对应 demo：`demo/html/3DGaussianSplatting.html`、`demo/html/3DGS-3DTiles.html`。
 
 ## Architecture Positioning
 
@@ -60,10 +60,10 @@ map.addSceneComponent(gs);
 
 ## 数据格式与大场景
 
-- 单体 `.splat`、`.ply` 或 `.spz` 可以由 `GaussianSplatting` 直接读取；检查数据文件的实际后缀，避免把 PLY / SPZ 当成 SPLAT 二进制。
-- 城市级、大文件或需要视点相关分块调度的成果，优先评估 3D Tiles Gaussian 路径。不要把 `GaussianSplatting` 单对象误当作自动分页器。
-- SPZ 是输入格式支持，不代表 MineMap 能从当前场景导出或重新编码 SPZ。
-- 如果使用外部 Spark 处理大型 3DGS，先阅读 [Spark demo adapter reference](references/spark-adapter.md)；它说明的是 `ThreeLayer` 上的 demo 集成，不是 MineMap 内建的 Spark API。
+-   单体 `.splat`、`.ply` 或 `.spz` 可以由 `GaussianSplatting` 直接读取；检查数据文件的实际后缀，避免把 PLY / SPZ 当成 SPLAT 二进制。
+-   城市级、大文件或需要视点相关分块调度的成果，优先评估 3D Tiles Gaussian 路径。不要把 `GaussianSplatting` 单对象误当作自动分页器。
+-   SPZ 是输入格式支持，不代表 MineMap 能从当前场景导出或重新编码 SPZ。
+-   如果使用外部 Spark 处理大型 3DGS，先阅读 [Spark demo adapter reference](references/spark-adapter.md)；它说明的是 `ThreeLayer` 上的 demo 集成，不是 MineMap 内建的 Spark API。
 
 ## Demo-backed Usage Patterns
 

@@ -2,7 +2,7 @@
 name: minemap-terrain-and-analysis
 description: MineMap 地形设置（setTerrain）、DEM 高程查询、地形分析、TerrainLeveling、相机碰撞高度与 terrain 相关约束。
 metadata:
-  minemap-version: 4.28.2
+    minemap-version: 4.28.3
 ---
 
 # MineMap Terrain and Analysis
@@ -248,9 +248,9 @@ map.setTerrain({ tiles: null });
 terrain 相关资料建议交叉看：
 
 -   官网与帮助入口：`https://minedata.cn/`
--   3D Ultra 开发指南：`https://minedata.cn/nce-support/guide-3D-Ultra`
--   3D Ultra API 参考：`https://minedata.cn/nce-support/api-3D-Ultra`
--   3D Ultra 示例中心：`https://minedata.cn/nce-support/demoCenter-3D-Ultra`
+-   3D Ultra 开发指南：`https://minedata.cn/mine-support/web/v4/guide`
+-   3D Ultra API 参考：`https://minedata.cn/mine-support/web/v4/documentation`
+-   3D Ultra 示例中心：`https://minedata.cn/mine-support/web/v4/demo`
 
 本地 demo 里和 terrain 强相关的证据源包括：
 
