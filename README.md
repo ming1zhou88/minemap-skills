@@ -1,4 +1,4 @@
-# MineMap Skills（基于 MineMap 4.28.2 源码）
+# MineMap Skills（基于 MineMap 4.28.3 源码）
 
 本目录按 `threejs-skills-main` 的结构，整理了 MineMap 地图引擎的技能规范文件（`SKILL.md`）。
 
@@ -6,7 +6,7 @@
 
 当前整理状态：
 
--   技能库已从 4.25.3、4.27.1 基线审计并更新到 MineMap `4.28.2`，当前共 64 个技能
+-   技能库已从 4.25.3、4.27.1 基线审计并更新到 MineMap `4.28.3`，当前共 64 个技能
 -   核对 master 的公开导出、实际实现、style schema 与 demo；源码有证据但无 demo 的能力注明验证边界
 -   新增矢量裁剪、气象规则网格体数据专题，并把压缩纹理、Style v8 差异、瓦片 URL / 请求安全整理为可独立加载的技能
 -   当前文档策略：优先写"推荐做法、禁用做法、失败案例、demo 证据"
@@ -16,7 +16,7 @@
 
 -   `SKILL-AUTHORING-TUTORIAL.md`：说明这套 skill 的生成逻辑、调研方法、拆分原则与编写经验
 
-## 4.28.2 更新与覆盖审查
+## 4.28.3 更新与覆盖审查
 
 当前新增 5 个独立任务专题：
 
@@ -97,8 +97,8 @@ sync 只生成版本和索引，API 内容仍需源码审查；--check 只读检
 
 ## 版本与校验基线
 
--   引擎版本：`minemap-3d-engine@4.28.2`（当前仓库 `master` checkout；提交见 manifest.json）
--   迭代对照：原技能库基线 `4.25.3` → `4.27.1` → 当前 `4.28.2`
+-   引擎版本：`minemap-3d-engine@4.28.3`（当前仓库 `master` checkout；提交见 manifest.json）
+-   迭代对照：原技能库基线 `4.25.3` → `4.27.1` → 当前 `4.28.3`
 -   校验依据：当前 checkout 的 `package.json`、公开 API / 实现源码和对应 demo；不把暂存或内部规划文件当作公开 API 承诺。
 -   重点源码：
     -   `source/api/map.js`、`source/index.js`
