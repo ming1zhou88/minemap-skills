@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       prerelease:
-        description: "鍙€夛細棰勫彂甯冨悗缂€锛屼緥濡?tp.1锛堝彂甯冨埌 next 鏍囩锛屼笉鍔?latest锛?
+        description: "Optional prerelease suffix, e.g. tp.1"
         required: false
         default: ""
 
@@ -58,4 +58,3 @@ jobs:
           files: "*.tgz"
           generate_release_notes: true
           allowUpdates: true
-
