@@ -2,7 +2,7 @@
 name: minemap-volume-cloud
 description: MineMap 气象规则网格三维体渲染。适用于加载体数据 JSON 或内存网格、设置颜色映射和阈值、裁切或沿线剖切体数据。
 metadata:
-  minemap-version: 4.28.3
+    minemap-version: 4.28.3
 ---
 
 # MineMap VolumeCloud

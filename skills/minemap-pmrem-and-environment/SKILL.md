@@ -2,7 +2,7 @@
 name: minemap-pmrem-and-environment
 description: MineMap environment 环境贴图、HDR/cubemap 输入与内部 PMREM 边界。用于全局 PBR 环境配置和资源管理，不推荐内部 PMREM 构造器。
 metadata:
-  minemap-version: 4.28.3
+    minemap-version: 4.28.3
 ---
 
 # MineMap PMREM and Environment

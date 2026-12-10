@@ -2,7 +2,7 @@
 name: minemap-events-and-picking
 description: MineMap 事件订阅模型、图层事件代理、once/off 管理、矢量与三维对象拾取。
 metadata:
-  minemap-version: 4.28.3
+    minemap-version: 4.28.3
 ---
 
 # MineMap Events and Picking

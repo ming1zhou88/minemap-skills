@@ -2,7 +2,7 @@
 name: minemap-style-system
 description: MineMap style 系统规范。用于 style v8 结构、`setStyle()`、diff/keepUserInfo、sprite/glyphs 与样式切换工作流。
 metadata:
-  minemap-version: 4.28.3
+    minemap-version: 4.28.3
 ---
 
 # MineMap Style System

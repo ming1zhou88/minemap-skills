@@ -2,7 +2,7 @@
 name: minemap-wmts-source
 description: MineMap WMTS capabilities 接入。用于解析 XML、选择图层和矩阵集、配置 raster source，并排查 REST/KVP 模板与层级不匹配。
 metadata:
-  minemap-version: 4.28.3
+    minemap-version: 4.28.3
 ---
 
 # MineMap WMTS

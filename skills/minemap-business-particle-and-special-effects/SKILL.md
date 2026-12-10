@@ -2,7 +2,7 @@
 name: minemap-business-particle-and-special-effects
 description: MineMap 粒子系统与特效业务规范。用于火焰、烟雾、喷泉、告警特效、氛围效果。
 metadata:
-  minemap-version: 4.28.3
+    minemap-version: 4.28.3
 ---
 
 # MineMap Business: Particle and Special Effects

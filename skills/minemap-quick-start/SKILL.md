@@ -2,7 +2,7 @@
 name: minemap-quick-start
 description: MineMap 4.0 新手快速上手与完整源码生成。用户第一次接入、快速起图、要可运行源码或最小示例，以及入门点标记、控件、相机飞行、栅格、聚合、3D Tiles、地形时使用；直接返回完整代码。
 metadata:
-  minemap-version: 4.28.3
+    minemap-version: 4.28.3
 ---
 
 # MineMap 4.0 快速上手源码

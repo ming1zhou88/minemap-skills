@@ -4,20 +4,20 @@
 
 本仓库是**分发包**：把 MineMap 二维/三维地图引擎的技能文档注册为 DSH（DeepSeek Harness）技能源。内容生成自 MineMap 引擎源码仓库的 4.28.3 基线（commit `698326b813dc2c842797e414e2180fa31c30d34c`），本仓库只做打包与分发，不手工改技能正文。
 
-- 包名：`minemap-skills`
+- 包名：`@minemap/minemap-skills`
 - 形态：DSH bundle（`dsh.bundle.patch` + 随包 `skills/`），不注册工具、不改 DSH 内核
 - 安装后：重启 DSH 或新开会话，技能进入会话技能目录，模型按需加载
 
 ## 安装
 
 ```sh
-dsh plugin --profile desktop add minemap-skills
+dsh plugin --profile desktop add @minemap/minemap-skills
 ```
 
 装完新开一个会话（或重启 DSH）即可看到技能。只装指定版本：
 
 ```sh
-dsh plugin --profile desktop add minemap-skills@4.28.3
+dsh plugin --profile desktop add @minemap/minemap-skills@4.28.3
 ```
 
 从源码目录安装（开发调试用）：
@@ -32,8 +32,8 @@ dsh plugin --profile desktop add ./minemap-skills
 ## 升级与卸载
 
 ```sh
-dsh plugin --profile desktop add minemap-skills@<新版本>
-dsh plugin --profile desktop remove minemap-skills
+dsh plugin --profile desktop add @minemap/minemap-skills@<新版本>
+dsh plugin --profile desktop remove @minemap/minemap-skills
 ```
 
 > 注意：`dsh plugin add` 走 pnpm，默认不会安装发布未满 24 小时的版本。刚发布就验证时请写明确版本号。

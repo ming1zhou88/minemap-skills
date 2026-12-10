@@ -2,7 +2,7 @@
 name: minemap-wind-field
 description: MineMap 规则网格风场和 GPU 粒子轨迹。用于 WindRenderer 数据转换、色带、粒子预算、启停和清理；体标量数据使用 volume-cloud。
 metadata:
-  minemap-version: 4.28.3
+    minemap-version: 4.28.3
 ---
 
 # MineMap Wind Field

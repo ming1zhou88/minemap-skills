@@ -1,5 +1,5 @@
 {
-  "name": "minemap-skills",
+  "name": "@minemap/minemap-skills",
   "version": "4.28.3",
   "description": "MineMap 2D/3D map engine API skills for AI coding assistants, generated from the 4.28.3 source.",
   "license": "Apache-2.0",

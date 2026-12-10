@@ -2,7 +2,7 @@
 name: minemap-framework-lifecycle
 description: MineMap 在 React/Vue 等框架中的挂载、resize、异步请求与销毁。用于路由切换、重复挂载、底图重载、监听和资源泄漏排查。
 metadata:
-  minemap-version: 4.28.3
+    minemap-version: 4.28.3
 ---
 
 # MineMap Framework Lifecycle

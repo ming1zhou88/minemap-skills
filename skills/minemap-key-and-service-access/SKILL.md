@@ -2,7 +2,7 @@
 name: minemap-key-and-service-access
 description: MineMap 4.0 试用 key 配置、调用量限制、服务不可用和 HTTP 401 排查，以及正式 key 申请指引。首次接入、生成快速上手源码、用户询问 key 或遇到授权失败时使用。
 metadata:
-  minemap-version: 4.28.3
+    minemap-version: 4.28.3
 ---
 
 # MineMap Key 与服务访问

@@ -2,7 +2,7 @@
 name: minemap-release-skill-maintenance
 description: 从 MineMap master 发布源码审计并更新技能库。用于生成新版本 skills、版本同步、覆盖和误用审查；不用于普通业务地图开发。
 metadata:
-  minemap-version: 4.28.3
+    minemap-version: 4.28.3
 ---
 
 # MineMap Release Skill Maintenance

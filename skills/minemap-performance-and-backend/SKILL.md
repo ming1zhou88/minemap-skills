@@ -2,7 +2,7 @@
 name: minemap-performance-and-backend
 description: MineMap 渲染后端偏好、当前 WebGL2/WebGL1 运行路径、降级策略、特效开关与性能调优；适用于核对设备实际后端和高成本渲染功能。
 metadata:
-  minemap-version: 4.28.3
+    minemap-version: 4.28.3
 ---
 
 # MineMap Performance and Backend

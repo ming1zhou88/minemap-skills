@@ -2,7 +2,7 @@
 name: minemap-sky-atmosphere
 description: MineMap 天空大气（Sky / SkyAtmosphere）专题。覆盖 map.getSky / enableSkyAtmosphere / disableSkyAtmosphere、瑞利散射、米散射、臭氧分布、太阳盘、大气透视 LUT 与天空盒纹理。
 metadata:
-  minemap-version: 4.28.3
+    minemap-version: 4.28.3
 ---
 
 # MineMap Sky and Atmosphere

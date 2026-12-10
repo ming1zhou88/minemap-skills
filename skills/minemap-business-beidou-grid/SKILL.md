@@ -2,7 +2,7 @@
 name: minemap-business-beidou-grid
 description: MineMap 北斗网格码业务规范。用于网格编码可视化、动态调度、网格高亮与空间索引表达。
 metadata:
-  minemap-version: 4.28.3
+    minemap-version: 4.28.3
 ---
 
 # MineMap Business: BeiDou Grid

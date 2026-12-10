@@ -2,7 +2,7 @@
 name: minemap-geojson-clustering-and-feature-state
 description: MineMap GeoJSON 聚合与 feature-state。用于大量点聚合、展开/分页查询、稳定要素 ID 和 hover 高亮，避免用 setData 重建数据表达选择状态。
 metadata:
-  minemap-version: 4.28.3
+    minemap-version: 4.28.3
 ---
 
 # GeoJSON Clustering and Feature State
