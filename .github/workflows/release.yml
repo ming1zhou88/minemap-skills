@@ -4,13 +4,11 @@ on:
   push:
     tags:
       - "v*"
+  workflow_dispatch:
 
 permissions:
   contents: write
   id-token: write
-
-env:
-  NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
 jobs:
   release:
@@ -19,15 +17,14 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
-          registry-url: https://registry.npmjs.org
+          node-version: 24
+      - run: sudo npm install -g npm@11
       - run: node scripts/verify-pack.cjs
 
-      # Optional: only runs when the repository has an NPM_TOKEN secret.
-      # Skipped automatically when the version is already on npm, so a tag
-      # pushed after a local `npm run release` does not fail.
+      # Trusted publishing (OIDC): no npm token and no one-time password.
+      # Requires a Trusted Publisher entry on npmjs.com for this repository and
+      # this workflow file, with "allow npm publish" enabled.
       - name: Publish to npm
-        if: env.NODE_AUTH_TOKEN != ''
         run: |
           PKG=$(node -p "require('./package.json').name")
           VER=$(node -p "require('./package.json').version")
