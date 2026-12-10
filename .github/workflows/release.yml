@@ -1,4 +1,4 @@
-name: release
+﻿name: release
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       prerelease:
-        description: "可选：预发布后缀，例如 tp.1（发布到 next 标签，不动 latest）"
+        description: "鍙€夛細棰勫彂甯冨悗缂€锛屼緥濡?tp.1锛堝彂甯冨埌 next 鏍囩锛屼笉鍔?latest锛?
         required: false
         default: ""
 
@@ -57,3 +57,5 @@ jobs:
         with:
           files: "*.tgz"
           generate_release_notes: true
+          allowUpdates: true
+
