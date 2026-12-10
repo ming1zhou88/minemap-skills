@@ -5,6 +5,11 @@ on:
     tags:
       - "v*"
   workflow_dispatch:
+    inputs:
+      prerelease:
+        description: "可选：预发布后缀，例如 tp.1（发布到 next 标签，不动 latest）"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -21,21 +26,34 @@ jobs:
       - run: sudo npm install -g npm@11
       - run: node scripts/verify-pack.cjs
 
+      - name: Resolve version
+        id: meta
+        run: |
+          VERSION=$(node -p "require('./package.json').version")
+          if [ -n "${{ inputs.prerelease }}" ]; then
+            VERSION="$VERSION-${{ inputs.prerelease }}"
+            npm version "$VERSION" --no-git-tag-version --allow-same-version
+          fi
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+
       # Trusted publishing (OIDC): no npm token and no one-time password.
       # Requires a Trusted Publisher entry on npmjs.com for this repository and
       # this workflow file, with "allow npm publish" enabled.
       - name: Publish to npm
         run: |
           PKG=$(node -p "require('./package.json').name")
-          VER=$(node -p "require('./package.json').version")
+          VER=${{ steps.meta.outputs.version }}
           if npm view "$PKG@$VER" version >/dev/null 2>&1; then
             echo "$PKG@$VER already published; skipping"
             exit 0
           fi
-          npm publish --access public --provenance
+          TAG=latest
+          if [ -n "${{ inputs.prerelease }}" ]; then TAG=next; fi
+          npm publish --access public --provenance --tag "$TAG"
 
       - run: npm pack
       - uses: softprops/action-gh-release@v2
+        if: startsWith(github.ref, 'refs/tags/')
         with:
           files: "*.tgz"
           generate_release_notes: true
