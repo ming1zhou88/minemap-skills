@@ -1,0 +1,5 @@
+node_modules/
+*.tgz
+.npm-cache/
+.plugin-market/
+.DS_Store

@@ -2,7 +2,7 @@
 name: minemap-scene-components
 description: MineMap 三维场景组件体系：SceneModel、SceneTileset、SceneObject（Earth/Skybox/AirLine 等），重点补全 glTF/glb 与 3D Tiles 参数边界。
 metadata:
-    minemap-version: 4.28.3
+  minemap-version: 4.28.3
 ---
 
 # MineMap Scene Components

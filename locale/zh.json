@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MineMap 技能库",
+    "description": "基于 MineMap 4.28.3 源码生成的二维/三维地图引擎 API 技能库，供 AI 编码助手直接加载。"
+  }
+}

@@ -2,7 +2,7 @@
 name: minemap-water-bodies
 description: MineMap 水体类选型与使用规范。覆盖 DynamicWater、Ocean、WaterPro、RiverFlowRenderer、FluidRenderer、FloodRenderer 与 ThreeLayer GPGPU 水文分析；按场景选择合适方案并正确接入、调参。当用户需要渲染水面、海面、河流、洪水或做水文分析时调用。
 metadata:
-    minemap-version: 4.28.3
+  minemap-version: 4.28.3
 ---
 
 # MineMap Water Bodies

@@ -1,7 +1,7 @@
 {
-  "engineVersion": "4.28.2",
-  "sourceCommit": "b61db1612ae8fc8d551a075f36115e501353b8c0",
-  "skillCount": 64,
+  "engineVersion": "4.28.3",
+  "sourceCommit": "698326b813dc2c842797e414e2180fa31c30d34c",
+  "skillCount": 66,
   "skills": [
     "minemap-2d-3d-overlay-and-classification",
     "minemap-3d-tiles-runtime-control",
@@ -29,6 +29,7 @@
     "minemap-geojson-clustering-and-feature-state",
     "minemap-global-configuration",
     "minemap-heatmap",
+    "minemap-key-and-service-access",
     "minemap-kml-source",
     "minemap-layer-system",
     "minemap-lighting-and-shadows",
@@ -46,6 +47,7 @@
     "minemap-post-process-and-render-pipeline",
     "minemap-primitive-adapt-terrain",
     "minemap-primitives-and-materials",
+    "minemap-quick-start",
     "minemap-release-skill-maintenance",
     "minemap-s3m",
     "minemap-scene-components",

@@ -2,7 +2,7 @@
 name: minemap-fundamentals
 description: MineMap 地图初始化、基础相机参数、生命周期事件、控件添加与清理。用于新建地图、初始化交互、规范化启动流程。
 metadata:
-    minemap-version: 4.28.3
+  minemap-version: 4.28.3
 ---
 
 # MineMap Fundamentals

@@ -2,7 +2,7 @@
 name: minemap-business-oblique-bim
 description: MineMap 倾斜摄影、BIM、glTF 与 3D Tiles 业务规范。用于园区、城市实景、厂区 BIM、单体模型装载。
 metadata:
-    minemap-version: 4.28.3
+  minemap-version: 4.28.3
 ---
 
 # MineMap Business: Oblique and BIM

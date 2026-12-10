@@ -2,7 +2,7 @@
 name: minemap-marker-and-popup
 description: MineMap 的 Marker 与 Popup 规范。涵盖 DOM 覆盖物、三维高度、distanceDisplayCondition、拖拽、内容 API、地形场景与常见失败场景。
 metadata:
-    minemap-version: 4.28.3
+  minemap-version: 4.28.3
 ---
 
 # MineMap Marker And Popup

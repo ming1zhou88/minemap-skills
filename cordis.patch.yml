@@ -1,0 +1,9 @@
+# MineMap skills pack: registers the bundled skills/ directory as a DSH skill source.
+# Resolves this package from the profile, so npm, git and tarball installs all work.
+- insert:
+    - id: minemap-skills
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: minemap
+        includeDefaultRoots: false
+        bundledSkillDir: !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('minemap-skills/package.json')), 'skills')

@@ -2,7 +2,7 @@
 name: minemap-style-v8-differences
 description: MineMap style v8 与 Mapbox Style Specification v8 的差异检查。适用于编写或迁移 style/source/layer JSON，判断 MineMap 专有字段、Mapbox 专有字段、layer type/source type/paint/layout 差异，避免把 fill-extrusion、hillshade、sky、slot、model、raster-dem、fog、imports 等 Mapbox v8 字段误用于 MineMap。
 metadata:
-    minemap-version: 4.28.3
+  minemap-version: 4.28.3
 ---
 
 # MineMap Style V8 差异

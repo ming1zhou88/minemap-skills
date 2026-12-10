@@ -1,0 +1,53 @@
+{
+  "name": "minemap-skills",
+  "version": "4.28.3",
+  "description": "MineMap 2D/3D map engine API skills for AI coding assistants, generated from the 4.28.3 source.",
+  "license": "Apache-2.0",
+  "author": "MineMap Team",
+  "type": "module",
+  "files": [
+    "cordis.patch.yml",
+    "skills",
+    "manifest.json",
+    "README.md",
+    "SKILLS.md",
+    "SKILL-AUTHORING-TUTORIAL.md",
+    "LICENSE",
+    "locale/*.json",
+    "icon.svg",
+    "icon.png",
+    "scripts"
+  ],
+  "exports": {
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "agent-skills",
+    "skill-pack",
+    "minemap",
+    "gis",
+    "map",
+    "3d"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ming1zhou88/minemap-skills.git"
+  },
+  "homepage": "https://github.com/ming1zhou88/minemap-skills#readme",
+  "bugs": "https://github.com/ming1zhou88/minemap-skills/issues",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

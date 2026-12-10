@@ -2,7 +2,7 @@
 name: minemap-business-gaussian-splatting
 description: MineMap Gaussian Splatting（3DGS）业务规范。适用于 .splat、PLY、SPZ 资产加载、定位、拾取和大场景选型；Spark 仅作为 demo 插件集成参考。
 metadata:
-    minemap-version: 4.28.3
+  minemap-version: 4.28.3
 ---
 
 # MineMap Business: Gaussian Splatting

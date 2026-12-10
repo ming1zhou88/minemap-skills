@@ -2,7 +2,7 @@
 name: minemap-kml-source
 description: MineMap KML 数据源。用于加载 KML XML 文件或内容，解析 LineStyle / IconStyle / LabelStyle / PolyStyle 等样式继承，并把 KML 属性映射为 line / circle / fill / symbol 派生图层。
 metadata:
-    minemap-version: 4.28.3
+  minemap-version: 4.28.3
 ---
 
 # MineMap KML Source

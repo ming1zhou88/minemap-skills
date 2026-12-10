@@ -5,7 +5,7 @@
 目标有两个：
 
 1. 教你如何继续写新的 skill
-2. 分享一套随 MineMap master 维护的整理方法；当前适用版本 4.28.2，源码提交见 manifest.json
+2. 分享一套随 MineMap master 维护的整理方法；当前适用版本 4.28.3，源码提交见 manifest.json
 
 ## 当前生成与验收流程
 

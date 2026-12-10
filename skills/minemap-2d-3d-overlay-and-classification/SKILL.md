@@ -2,7 +2,7 @@
 name: minemap-2d-3d-overlay-and-classification
 description: MineMap 二三维叠加规范。覆盖矢量贴地、贴模型、对象接受/拒绝贴合、symbol 自动赋高、以及 raster 深度测试与图层顺序控制。
 metadata:
-    minemap-version: 4.28.3
+  minemap-version: 4.28.3
 ---
 
 # MineMap 2D/3D Overlay and Classification

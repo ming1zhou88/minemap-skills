@@ -2,7 +2,7 @@
 name: minemap-volume-rendering
 description: MineMap 3D 体渲染（VolumeShell）场景组件。用于医学、地质、海洋等场景的多时次 / 多数据类型体渲染，叠加 2D 切片堆叠并支持 urlBuilder 动态切换数据源。
 metadata:
-    minemap-version: 4.28.3
+  minemap-version: 4.28.3
 ---
 
 # MineMap Volume Rendering

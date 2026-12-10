@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="MineMap skills">
+  <rect width="64" height="64" rx="14" fill="#0b1f3a"/>
+  <g stroke="#1e4e8c" stroke-width="1.5" opacity="0.9">
+    <path d="M12 24h40M12 40h40M24 12v40M40 12v40"/>
+  </g>
+  <path d="M14 46 26 30l10 8 14-20" fill="none" stroke="#22d3ee" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="14" cy="46" r="3.2" fill="#22d3ee"/>
+  <circle cx="36" cy="38" r="3.2" fill="#22d3ee"/>
+  <path d="M50 14a7 7 0 0 0-7 7c0 5.2 7 11 7 11s7-5.8 7-11a7 7 0 0 0-7-7Z" fill="#ffffff"/>
+  <circle cx="50" cy="21" r="2.6" fill="#0b1f3a"/>
+</svg>

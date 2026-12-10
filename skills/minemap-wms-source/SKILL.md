@@ -2,7 +2,7 @@
 name: minemap-wms-source
 description: MineMap WMS 接入与请求排查。用于 raster source 的 scheme wms、GetMap URL、投影和范围；不承诺自动解析 WMS capabilities。
 metadata:
-    minemap-version: 4.28.3
+  minemap-version: 4.28.3
 ---
 
 # MineMap WMS
